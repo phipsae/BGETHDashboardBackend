@@ -9,7 +9,12 @@
     "start": "node dist/index.js",
     "typecheck": "tsc --noEmit"
   },
-  "keywords": ["ethereum", "viem", "uniswap", "gas-price"],
+  "keywords": [
+    "ethereum",
+    "viem",
+    "uniswap",
+    "gas-price"
+  ],
   "license": "MIT",
   "dependencies": {
     "express": "^4.21.1",
