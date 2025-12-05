@@ -1,0 +1,30 @@
+{
+  "name": "bgeth-dashboard-backend",
+  "version": "1.0.0",
+  "description": "ETH data backend for price and gas information",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["ethereum", "viem", "uniswap", "gas-price"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.1",
+    "viem": "^2.21.40",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
